@@ -1,7 +1,6 @@
 # sales_and_profitability_dashboard
 
-
-An interactive Excel dashboard that gives a quick view of sales performance
+This is an interactive Excel dashboard that gives a quick view of sales performance
 and profitability across European markets. It shows how much the business
 sells, how much profit it keeps, and where that revenue comes from.
 
